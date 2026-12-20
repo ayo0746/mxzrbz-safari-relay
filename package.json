@@ -1,0 +1,16 @@
+{
+  "name": "mxzrbz-safari-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Safari-compatible relay for the mxzrbz video H5",
+  "main": "mxz_relay.mjs",
+  "scripts": {
+    "start": "node mxz_relay.mjs",
+    "dev": "node mxz_relay.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
